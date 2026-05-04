@@ -1,16 +1,17 @@
-* {
+/* * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     color: white;
-    font-size: 14px;
-}
+    
+} */
 
 body {
     background-color: black;
     color: white;
-    margin-top: 20px;
-    margin-left: 50px;
+    /* margin-top: 20px;
+    margin-left: 50px; */
+    margin: 20px;
 }
 /* 
 .container {
@@ -44,7 +45,7 @@ body {
     grid-column: 1/4;
 } */
 
-
+/* 
 .containertwo {
     display: grid;
     background-color: white;
@@ -90,4 +91,9 @@ body {
 }
 .bottomleft{
     background-color: rgb(255, 0, 0);
-}
+} */
+
+
+/* grid  */
+
+
